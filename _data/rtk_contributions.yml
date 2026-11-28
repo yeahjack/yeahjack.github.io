@@ -1,7 +1,7 @@
 # Full author search and PR states checked against GitHub REST and GraphQL APIs.
 # Each PR belongs to exactly one primary category; stacked diffs are not additive.
 # Event timestamps are ISO 8601 UTC so same-day entries also sort chronologically.
-checked_on: "2026-11-25"
+checked_on: "2026-11-28"
 author: yeahjack
 repository: "https://github.com/rtk-ai/rtk"
 search_url: "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+author%3Ayeahjack"
@@ -69,6 +69,16 @@ groups:
     title: Command output & tool support
     summary: "Reducing redundant output without losing diagnostics, argument boundaries or the behavior developers expect from their tools."
     pull_requests:
+      - number: 5318
+        title: Preserve leading argument separators
+        status: open
+        submitted_on: "2026-11-27T22:26:50Z"
+        summary: "Preserves the original leading -- on selected passthrough command routes, keeping command options separate from operands without changing later separators or exit status."
+      - number: 5317
+        title: Compact successful Vite+ test output
+        status: open
+        submitted_on: "2026-11-27T22:26:50Z"
+        summary: "Compacts recognized output from successful one-shot Vite+ tests while retaining counts and diagnostics. Runs the underlying command once, and passes through failures, explicit reporters and interactive modes."
       - number: 5165
         title: Skip execution-denied Windows PATH candidates
         status: open
