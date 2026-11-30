@@ -24,7 +24,7 @@ academic_script: false
         <div><dt>Open</dt><dd>{{ open_prs | size }}</dd></div>
         <div><dt>Closed, not merged</dt><dd>{{ closed_prs | size }}</dd></div>
       </dl>
-      <p class="rtk-record-note">Angular build support, safer uninstallation, weekly analytics fixes, and the Go test pipe fallback are included in <a href="{{ record.latest_release.url }}" rel="noopener noreferrer">{{ record.latest_release.tag }}</a>.</p>
+      <p class="rtk-record-note">Recall output accounting and JSON export shipped in <a href="{{ record.latest_release.url }}" rel="noopener noreferrer">{{ record.latest_release.tag }}</a>.</p>
       <p class="rtk-record-note">Status checked on <time datetime="{{ record.checked_on }}">{{ record.checked_on | date: '%B %-d, %Y' }}</time>. Open PRs describe proposed work, not shipped features. Merged PRs may not yet be included in a release. Some PRs form a dependency stack, so their diffs should not be added together.</p>
     </header>
     <div class="rtk-layout">
