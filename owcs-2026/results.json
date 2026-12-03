@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03",
-  "source": "User-supplied Liquipedia bracket screenshot and WBG 3:0 confirmation; format from Liquipedia",
-  "mode": "snapshot",
+  "updated_at": "2026-12-03T11:21:38Z",
+  "source": "Prior seven results retained from user-confirmed screenshot and WBG result. G5 final verified from r/Competitiveoverwatch Dec 3 daily match thread and Match 4 post-match discussion: https://www.reddit.com/r/Competitiveoverwatch/comments/1ybjpm8/overwatch_champions_series_2026_world_finals_dec_3/ ; https://www.reddit.com/r/Competitiveoverwatch/comments/1ybrf5d/overwatch_champions_series_2026_world_finals/ . Bracket and FT3 format cross-checked against https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals and https://owtvgg-production.up.railway.app/tournaments/world-finals-owcs-2026 (score indexes lagged).",
+  "mode": "web",
   "matches": {
     "1": {
       "teams": [
@@ -40,6 +40,16 @@
       ],
       "score": [
         2,
+        0
+      ]
+    },
+    "5": {
+      "teams": [
+        "T1",
+        "TL"
+      ],
+      "score": [
+        3,
         0
       ]
     },
