@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-03T11:21:38Z",
-  "source": "Prior seven results retained from user-confirmed screenshot and WBG result. G5 final verified from r/Competitiveoverwatch Dec 3 daily match thread and Match 4 post-match discussion: https://www.reddit.com/r/Competitiveoverwatch/comments/1ybjpm8/overwatch_champions_series_2026_world_finals_dec_3/ ; https://www.reddit.com/r/Competitiveoverwatch/comments/1ybrf5d/overwatch_champions_series_2026_world_finals/ . Bracket and FT3 format cross-checked against https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals and https://owtvgg-production.up.railway.app/tournaments/world-finals-owcs-2026 (score indexes lagged).",
+  "updated_at": "2026-12-04T05:16:23Z",
+  "source": "Prior seven results retained from user-confirmed screenshot and WBG result. G5 final verified from r/Competitiveoverwatch Dec 3 daily match thread and Match 4 post-match discussion: https://www.reddit.com/r/Competitiveoverwatch/comments/1ybjpm8/overwatch_champions_series_2026_world_finals_dec_3/ ; https://www.reddit.com/r/Competitiveoverwatch/comments/1ybrf5d/overwatch_champions_series_2026_world_finals/ . Bracket and FT3 format cross-checked against https://liquipedia.net/overwatch/Overwatch_Champions_Series/2026/World_Finals and https://owtvgg-production.up.railway.app/tournaments/world-finals-owcs-2026 (score indexes lagged). G9 (Dallas Fuel 2-0 TSM, Dec 4) verified as Completed, FT2, with both map results and DAL advancing, at https://owtics.gg/en-US/esports/match/2938 ; corroborated by Dec 4 post-match score in https://www.reddit.com/r/Competitiveoverwatch/comments/1ycega1/overwatch_champions_series_2026_world_finals_dec_4/ . Official schedule and OWTV tournament snapshots still showed the earlier live status: https://esports.overwatch.com/en-us/schedule ; https://owtvgg-production.up.railway.app/tournaments/world-finals-owcs-2026 .",
   "mode": "web",
   "matches": {
     "1": {
@@ -81,6 +81,16 @@
       "score": [
         2,
         3
+      ]
+    },
+    "9": {
+      "teams": [
+        "DAL",
+        "TSM"
+      ],
+      "score": [
+        2,
+        0
       ]
     }
   }
