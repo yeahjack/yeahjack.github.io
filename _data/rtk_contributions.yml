@@ -1,7 +1,7 @@
 # Full author search and PR states checked against GitHub REST and GraphQL APIs.
 # Each PR belongs to exactly one primary category; stacked diffs are not additive.
 # Event timestamps are ISO 8601 UTC so same-day entries also sort chronologically.
-checked_on: "2026-12-01"
+checked_on: "2026-12-06"
 author: yeahjack
 repository: "https://github.com/rtk-ai/rtk"
 search_url: "https://github.com/rtk-ai/rtk/pulls?q=is%3Apr+author%3Ayeahjack"
@@ -93,7 +93,6 @@ groups:
       - number: 5164
         title: Preserve baseline x86-64 CPU compatibility
         status: open
-        draft: true
         submitted_on: "2026-11-18T13:14:44Z"
         summary: "Pins C compilation to the baseline x86-64 instruction set for musl release artifacts and adds QEMU smoke tests for CPUs without AVX or AVX2. Reproduces the official v1.2.0 startup failure and checks patched builds without disabling runtime-dispatched SIMD."
       - number: 4624
